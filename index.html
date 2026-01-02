@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>junseokh - System Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            bg: '#1a1a1a',
+                            card: '#2a2a2a',
+                            cardHover: '#333333',
+                        },
+                        accent: {
+                            red: '#e23636',
+                            redDark: '#dc2626',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg text-gray-200 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-dark-bg/95 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="text-xl font-bold text-white hover:text-accent-red transition-colors">junseokh</a>
+                <div class="flex gap-6">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <div class="mb-6">
+                <div class="w-48 h-48 mx-auto flex items-center justify-center mb-6 animate-float">
+                    <img src="images/spiderman_logo.png"
+                         alt="Spider-Man Logo"
+                         class="w-full h-full object-contain drop-shadow-2xl hover:scale-110 transition-transform duration-300 cursor-pointer"
+                         id="spiderman-logo">
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 text-white">
+                안녕하세요, <span class="text-accent-red">junseokh</span>입니다
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-6">
+                System Engineer - OnPrem. OS 관리
+            </p>
+            <p class="text-lg text-gray-500 mb-8">
+                스파이더맨이 제일 좋아 🕸️
+            </p>
+            <a href="#contact" class="inline-block bg-accent-red hover:bg-accent-redDark text-white font-semibold px-8 py-3 rounded-lg transition-all transform hover:scale-105">
+                Contact Me
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="bg-dark-card rounded-xl p-8 hover:bg-dark-cardHover transition-colors">
+                <p class="text-lg text-gray-300 leading-relaxed mb-4">
+                    온프레미스 환경에서 OS 관리를 담당하는 시스템 엔지니어입니다.
+                </p>
+                <p class="text-lg text-gray-300 leading-relaxed mb-4">
+                    Linux와 Windows 서버 환경에서의 시스템 구축, 운영, 자동화에 열정을 가지고 있으며,
+                    컨테이너 기술과 인프라 자동화를 통해 효율적인 시스템 관리를 추구합니다.
+                </p>
+                <p class="text-lg text-gray-300 leading-relaxed">
+                    여가 시간에는 스파이더맨 시리즈를 즐기며, 기술 블로그를 읽고 새로운 기술을 학습하는 것을 좋아합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-dark-card/30">
+        <div class="max-w-6xl mx-auto fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">🐹</div>
+                    <h3 class="font-semibold text-white">Golang</h3>
+                    <p class="text-sm text-gray-500">Programming</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">🐳</div>
+                    <h3 class="font-semibold text-white">Docker</h3>
+                    <p class="text-sm text-gray-500">Containerization</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">🐧</div>
+                    <h3 class="font-semibold text-white">Linux</h3>
+                    <p class="text-sm text-gray-500">Operating System</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">🪟</div>
+                    <h3 class="font-semibold text-white">Windows</h3>
+                    <p class="text-sm text-gray-500">Operating System</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">📜</div>
+                    <h3 class="font-semibold text-white">Shell Script</h3>
+                    <p class="text-sm text-gray-500">Automation</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">⚙️</div>
+                    <h3 class="font-semibold text-white">System Admin</h3>
+                    <p class="text-sm text-gray-500">Infrastructure</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">🔧</div>
+                    <h3 class="font-semibold text-white">DevOps</h3>
+                    <p class="text-sm text-gray-500">Operations</p>
+                </div>
+                <div class="skill-card">
+                    <div class="text-4xl mb-3">☁️</div>
+                    <h3 class="font-semibold text-white">OnPrem</h3>
+                    <p class="text-sm text-gray-500">Infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio/Timeline Section -->
+    <section id="portfolio" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto fade-in">
+            <h2 class="section-title">Career Timeline</h2>
+            <p class="text-center text-gray-400 mb-12">프로젝트와 경험을 추가할 수 있는 공간입니다</p>
+
+            <div class="space-y-6">
+                <!-- 2025-현재 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-accent-red/20 rounded-lg flex items-center justify-center text-accent-red font-bold">
+                                NOW
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2025 - 현재</h3>
+                            <p class="text-gray-400 mb-4">진행 중인 프로젝트와 활동</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2022-2024 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                22-24
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2022 - 2024</h3>
+                            <p class="text-gray-400 mb-4">최근 3년간의 경험</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2019-2021 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                19-21
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2019 - 2021</h3>
+                            <p class="text-gray-400 mb-4">성장의 시기</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2016-2018 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                16-18
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2016 - 2018</h3>
+                            <p class="text-gray-400 mb-4">발전의 시기</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2013-2015 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                13-15
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2013 - 2015</h3>
+                            <p class="text-gray-400 mb-4">경험 쌓기</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2010-2012 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                10-12
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2010 - 2012</h3>
+                            <p class="text-gray-400 mb-4">배움의 시작</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2007-2009 -->
+                <div class="timeline-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-gray-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">
+                                07-09
+                            </div>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2">2007 - 2009</h3>
+                            <p class="text-gray-400 mb-4">첫 걸음</p>
+                            <div class="bg-dark-bg/50 rounded-lg p-4 border-2 border-dashed border-gray-700">
+                                <p class="text-gray-500 text-center">프로젝트를 추가해보세요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-dark-card/30">
+        <div class="max-w-4xl mx-auto fade-in text-center">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="text-gray-400 mb-8">프로젝트 협업이나 문의사항이 있으시면 연락주세요</p>
+
+            <div class="bg-dark-card rounded-xl p-8 hover:bg-dark-cardHover transition-colors">
+                <div class="flex items-center justify-center gap-4 mb-6">
+                    <div class="w-16 h-16 bg-accent-red/20 rounded-full flex items-center justify-center text-3xl">
+                        📧
+                    </div>
+                </div>
+                <a href="mailto:junseok.hyun@gmail.com" class="text-2xl font-semibold text-accent-red hover:text-accent-redDark transition-colors">
+                    junseok.hyun@gmail.com
+                </a>
+                <p class="text-gray-500 mt-4">이메일로 연락주시면 빠르게 답변드리겠습니다</p>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <p class="text-gray-600">
+                    © 2025 junseokh. All rights reserved. Made with ❤️ and 🕷️
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
